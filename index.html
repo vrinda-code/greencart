@@ -1,0 +1,154 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>GreenCart — Shop Local, Shop Green</title>
+<meta name="description" content="A responsive marketplace connecting local eco-friendly vendors with nearby shoppers." />
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,600;9..144,700&family=Public+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
+<link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+
+<nav class="site-nav">
+  <div class="wrap">
+    <a href="index.html" class="brand">
+      <span class="seed"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M5 13c0-5 4-9 9-9h5v2c0 7-5 12-11 12H5v-5z"/><path d="M5 19c4-4 9-8 14-13"/></svg></span>
+      GreenCart
+    </a>
+    <ul class="nav-links">
+      <li><a href="index.html" class="active">Catalog</a></li>
+      <li><a href="vendor.html?v=Sunroot%20Farms">Vendors</a></li>
+      <li>
+        <a href="cart.html" class="nav-cart">
+          <svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="9" cy="20" r="1.4"/><circle cx="18" cy="20" r="1.4"/><path d="M2.5 3h2l2.6 12.4a2 2 0 0 0 2 1.6h8.2a2 2 0 0 0 2-1.6L21 7H6"/></svg>
+          Cart
+          <span class="cart-count" data-cart-count data-empty="true">0</span>
+        </a>
+      </li>
+    </ul>
+    <button class="nav-toggle" aria-label="Toggle menu" aria-expanded="false">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M3 6h18M3 12h18M3 18h18"/></svg>
+    </button>
+  </div>
+</nav>
+
+<header class="hero">
+  <div class="hero-blob" style="width:420px;height:420px;top:-160px;right:-120px;"></div>
+  <div class="hero-blob" style="width:220px;height:220px;bottom:-100px;right:340px;background:var(--sage);opacity:0.18;"></div>
+  <div class="wrap">
+    <div>
+      <span class="eyebrow">Local &amp; verified vendors</span>
+      <h1>Shop local.<br>Shop <em>green</em>.</h1>
+      <p class="hero-sub">GreenCart connects nearby eco-friendly vendors — farms, makers, and artisans — with shoppers who want to buy well without the markup of a big marketplace app.</p>
+      <div class="hero-actions">
+        <a href="#catalog" class="btn btn-primary">Browse the catalog</a>
+        <a href="vendor.html?v=Sunroot%20Farms" class="btn btn-ghost">Meet a vendor</a>
+      </div>
+      <div class="hero-stats">
+        <div><strong id="stat-vendors">—</strong><span>Local vendors</span></div>
+        <div><strong id="stat-products">—</strong><span>Products listed</span></div>
+        <div><strong>0%</strong><span>Platform commission</span></div>
+      </div>
+    </div>
+    <div class="hero-visual">
+      <div class="veg-card card-a">
+        <span class="seed"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M12 21V10"/><path d="M12 10c0-4-3-6-7-6 0 4 3 7 7 6z"/><path d="M12 13c0-3 3-5 6-5 0 3-2 6-6 5z"/></svg></span>
+        <h3>Sunroot Farms</h3>
+        <p>Heirloom tomatoes, picked this morning</p>
+      </div>
+      <div class="veg-card card-b">
+        <span class="seed" style="background:var(--dark);color:var(--sage);"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2l2.2 4.5 5 .7-3.6 3.5.9 5-4.5-2.4-4.5 2.4.9-5L4.8 7.2l5-.7z"/></svg></span>
+        <h3>Verified local</h3>
+        <p>Every vendor is reviewed before listing</p>
+      </div>
+    </div>
+  </div>
+</header>
+
+<section class="section section-tight">
+  <div class="wrap">
+    <div class="section-head">
+      <div>
+        <span class="kicker">Why GreenCart</span>
+        <h2>Built for small vendors, not big margins</h2>
+      </div>
+    </div>
+    <div class="feature-grid">
+      <div class="feature-card">
+        <span class="seed"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="7"/><path d="M21 21l-4.3-4.3"/></svg></span>
+        <h3>Find what's actually local</h3>
+        <p>Filter and search a catalog of products from vendors near you, not a warehouse three states away.</p>
+      </div>
+      <div class="feature-card">
+        <span class="seed"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M12 21V10"/><path d="M12 10c0-4-3-6-7-6 0 4 3 7 7 6z"/><path d="M12 13c0-3 3-5 6-5 0 3-2 6-6 5z"/></svg></span>
+        <h3>Every vendor is verified</h3>
+        <p>Vendor profiles show who you're buying from, where they're based, and how their goods are made.</p>
+      </div>
+      <div class="feature-card">
+        <span class="seed"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><circle cx="9" cy="20" r="1.4"/><circle cx="18" cy="20" r="1.4"/><path d="M2.5 3h2l2.6 12.4a2 2 0 0 0 2 1.6h8.2a2 2 0 0 0 2-1.6L21 7H6"/></svg></span>
+        <h3>A cart that respects you</h3>
+        <p>No account walls or hidden fees — your cart is saved right in your browser, ready when you are.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="section" id="catalog">
+  <div class="wrap">
+    <div class="section-head">
+      <div>
+        <span class="kicker">The catalog</span>
+        <h2>Browse every listing</h2>
+      </div>
+    </div>
+
+    <div class="toolbar">
+      <div class="search-field">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="7"/><path d="M21 21l-4.3-4.3"/></svg>
+        <input type="search" id="search-input" placeholder="Search products or vendors…" aria-label="Search products" />
+      </div>
+      <div class="chip-row" id="category-chips"></div>
+    </div>
+
+    <p class="result-count" id="result-count"></p>
+    <div class="grid" id="product-grid"></div>
+    <div class="empty-state" id="empty-state" hidden>
+      <span class="seed"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="7"/><path d="M21 21l-4.3-4.3"/></svg></span>
+      <h3>No products match that search</h3>
+      <p>Try a different keyword or clear the category filter.</p>
+    </div>
+  </div>
+</section>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div>
+      <div class="brand">
+        <span class="seed"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M5 13c0-5 4-9 9-9h5v2c0 7-5 12-11 12H5v-5z"/><path d="M5 19c4-4 9-8 14-13"/></svg></span>
+        GreenCart
+      </div>
+      <p>A capstone project for the IBM SkillsBuild Web Development Fundamentals course — built with HTML5, CSS3 and JavaScript.</p>
+    </div>
+    <div>
+      <h4>Shop</h4>
+      <ul>
+        <li><a href="index.html">Catalog</a></li>
+        <li><a href="cart.html">Your cart</a></li>
+      </ul>
+    </div>
+    <div>
+      <h4>Vendors</h4>
+      <ul id="footer-vendor-links"></ul>
+    </div>
+  </div>
+  <div class="wrap footer-bottom">© 2026 GreenCart. A student project — not a live marketplace.</div>
+</footer>
+
+<script src="js/products.js"></script>
+<script src="js/app.js"></script>
+<script src="js/catalog.js"></script>
+</body>
+</html>
